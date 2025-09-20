@@ -1,12 +1,9 @@
 ##``AlpesPartners TO_BE 
 
 BoundedContext AffiliateProgram implements AffiliateMarketing, ContractsAndOnboarding {
-
 type = FEATURE
-
 domainVisionStatement "Programas de afiliados, reglas de comisión y ciclo de vida del afiliado dentro de un
 programa"
-
 }
 
  `BoundedContext TrackingAttribution implements TrackingAndAttribution { `
