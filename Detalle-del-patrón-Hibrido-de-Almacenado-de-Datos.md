@@ -39,3 +39,6 @@
 El modelo híbrido ofrece un balance adecuado entre independencia y coordinación.  
 - Los servicios autónomos evolucionan sin restricciones.  
 - Los servicios interdependientes mantienen sincronización confiable gracias al almacenamiento compartido.  
+
+
+<img width="1682" height="630" alt="image" src="https://github.com/user-attachments/assets/afdb7280-c2f0-4d39-93ce-eadcb5ff54ec" />
