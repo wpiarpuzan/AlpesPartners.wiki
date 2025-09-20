@@ -130,7 +130,6 @@ ContextMap AlpesPartnersTOBE {
   AffiliateProgram [D] <- [U] EventBus 
 }
 
-
  
 <img width="1177" height="442" alt="image" src="https://github.com/user-attachments/assets/4f2553c6-2618-4188-b6eb-d421870b1797" />
 
