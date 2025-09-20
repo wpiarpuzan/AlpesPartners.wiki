@@ -1,12 +1,13 @@
-# Entrega 5 Diseño y construcción de soluciones no monolíticas — Proyecto: AlpesPartners 
+# Entrega 5 Diseño y construcción de soluciones no monolíticas 
+## Proyecto: AlpesPartners 
 ---
 
 ## Integrantes Grupo Escalando Ando 
 
-- **William Andrés Piarpuzán 
-- **Karen Tarazona 
-- **Felipe Rivera 
-- **Juan Pablo Camacho 
+- William Andrés Piarpuzán 
+- Karen Tarazona 
+- Felipe Rivera 
+- Juan Pablo Camacho 
 
 ---
 
