@@ -13,14 +13,14 @@
 ## Estrategia Seleccionada: **Híbrida**  
 
 - **Microservicio de Clientes**  
-  - Mantiene **base de datos independiente**.  
+  - Mantiene base de datos independiente.  
   - Dominio autónomo, sin dependencias críticas.  
 
 - **Microservicios de Pagos y Campañas**  
-  - **Comparten base de datos**.  
+  - Comparten base de datos.  
   - Justificación:  
-    - Participan en un **patrón Saga**.  
-    - Requieren **coordinación transaccional** y consistencia.  
+    - Participan en un patrón Saga.  
+    - Requieren coordinación transaccional y consistencia.  
     - La BD compartida simplifica la orquestación y reduce la complejidad de compensaciones.  
 
 ---
