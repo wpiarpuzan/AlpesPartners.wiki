@@ -27,15 +27,15 @@
 
 ## Justificación Arquitectónica  
 
-- **Autonomía** → Bases separadas para servicios independientes.  
-- **Simplicidad operativa** → Evita sobrecarga en coordinación entre pagos y campañas.  
-- **Consistencia** → BD compartida para dominios con transacciones distribuidas críticas.  
-- **Evolución futura** → Posibilidad de migrar hacia mayor descentralización.  
+- **Autonomía**: Bases separadas para servicios independientes.  
+- **Simplicidad operativa**: Evita sobrecarga en coordinación entre pagos y campañas.  
+- **Consistencia**: BD compartida para dominios con transacciones distribuidas críticas.  
+- **Evolución futura**: Posibilidad de migrar hacia mayor descentralización.  
 
 ---
 
 ## Conclusión  
 
-El modelo **híbrido** ofrece un balance adecuado entre independencia y coordinación.  
+El modelo híbrido ofrece un balance adecuado entre independencia y coordinación.  
 - Los servicios autónomos evolucionan sin restricciones.  
 - Los servicios interdependientes mantienen sincronización confiable gracias al almacenamiento compartido.  
