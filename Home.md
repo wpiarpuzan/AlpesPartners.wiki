@@ -1,0 +1,26 @@
+# Entrega 5 Diseño y construcción de soluciones no monolíticas — Proyecto: AlpesPartners 
+---
+
+## Integrantes Grupo Escalando Ando 
+
+- **William Andrés Piarpuzán 
+- **Karen Tarazona 
+- **Felipe Rivera 
+- **Juan Pablo Camacho 
+
+---
+
+## Contenido
+- [Detalle diseño de experimentos](Link)
+- [Resultados cuantitativos y cualitativos](Link)
+- [Detalle del patrón Hibrido de Almacenado de Datos](Link)
+- [Detalle del patrón saga](Link)
+- [Detalle de plataforma de despliegue](Link)
+- [Mapa de contexto refinado](Link)
+- [Puntos de Vista refinados](Link)
+- [Colección de postman](Link)
+- [Documento contribución individual](Link)
+
+
+
+
