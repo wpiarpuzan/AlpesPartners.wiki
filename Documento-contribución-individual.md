@@ -10,8 +10,9 @@
 |               | - Resolución de conflictos y pruebas (happy path, pruebas adicionales).  
 |               | - Soporte en configuración y README.  
 |               | - Documentación de la Wiki
-| **karentarazonaj** | - Diseño de esquemas de BD (Campañas, Clientes, Pagos).  
+| **karentarazonaj** | - Esquemas de BD (Clientes, Pagos-Campañas).  
 |               | - Desarrollo y refactor de BFF (adaptadores, HTTP clients).  
+|               | - Comunicación BFF con microservicios Campañas, Clientes, Pagos 
 |               | - Configuración de APIs y variables (`DB_URL`, `PULSAR_BROKER_URL`).  
 |               | - Refactor a microservicios y scripts E2E.
 |               | - Soporte en configuración y README.  
