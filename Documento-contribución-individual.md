@@ -17,15 +17,16 @@
 |               | - Soporte en configuración y README.  
 |               | - Documentación de la Wiki  
 | **FelipeRivera** | - Desarrollo del microservicio de Pagos.  
-|               | - Separación de modulos entrega inicial a microservicios
+|               | - Separación de módulos entrega inicial a microservicios
 |               | - Implementación de saga (primer intento).  
 |               | - Desarrollo de experimento 
 |               | - Soporte en configuración y README.  
 |               | - Documentación de la Wiki
 | **wpiarpuzan** | - Desarrollo inicial del sistema (cargue de AlpesPartners).  
 |               | - Creación del microservicio de Clientes
+|               | - Configuración microservicio Clientes con Pulsar para subscripción.
 |               | - Desarrollo de experimento 
-|               | - Despliegue de entrega en nube
+|               | - Configuración parcial en nube con GCP (Rama Configuración GCP - - Bash / k8s).
 |               | - Soporte en configuración y README.  
-|               | - Documentación de la Wiki
+|               | - Documentación de la Wiki.
 
