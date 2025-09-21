@@ -1,9 +1,10 @@
 # Plan de Actividades de Trabajo  
 
-| Actividad                 | Responsable        |
-|----------------------------|-------------------|
-| Levantamiento de requisitos | Equipo de Análisis |
-| Diseño de arquitectura     | Arquitecto        |
-| Desarrollo módulo A        | Dev Backend       |
-| Pruebas funcionales        | QA                |
-| Despliegue en ambiente QA  | DevOps            |
+# Actividades por Responsable
+
+| Responsable   | Actividades                                                                                                      |
+|---------------|------------------------------------------------------------------------------------------------------------------|
+| **juanpa10**  | - Resolver conflictos de puertos y despliegues (incluyendo AWS).<br>- Implementar lógica de espera y reintentos para conexión a DB en `init_db` y consumidores.<br>- Ajustar resolución de hostname de DB con reintentos y logging.<br>- Construir imagen propia de Postgres y documentarla.<br>- Ajustar variables de retry para publisher de Pulsar.<br>- Hacer publisher de campañas más resiliente.<br>- Asegurar inicio de consumidores con `START_CONSUMERS=1` y esperar Postgres.<br>- Ajustar scripts de entrypoint a POSIX LF.<br>- Resolver conflictos de pull prohibido.<br>- Refactorizar módulo de campañas.<br>- Realizar pruebas adicionales y finalizar pruebas iniciales.<br>- Lograr happy path funcionando y limpiar ejemplos.<br>- Publicar versión local estable.<br>- Crear archivo `api.py`.<br>- Realizar primer commit del repositorio.<br>- Actualizar README (junto con equipo). |
+| **karentarazonaj** | - Crear esquemas de base de datos para Campañas, Clientes y Pagos.<br>- Implementar infraestructura BFF con adaptadores (clientes, pagos y campañas).<br>- Refactorizar BFF para usar HTTP clients con Alpes Partners services.<br>- Actualizar adaptador de campañas para usar API REST.<br>- Actualizar `SQLALCHEMY_DATABASE_URI` para usar `DB_URL`.<br>- Actualizar configuración de `PULSAR_BROKER_URL`.<br>- Eliminar archivos de activación y configuración Python 3.11.<br>- Actualizar README (junto con equipo). |
+| **FelipeRivera** | - Implementar módulo de pagos.<br>- Ajustar y corregir módulo de Pagos.<br>- Implementar saga (primer intento).<br>- Ajustar comando en repositorio.<br>- Realizar correcciones en código y configuración de Pulsar.<br>- Corregir API de clientes.<br>- Migrar módulos a servicios independientes y actualizar scripts E2E.<br>- Actualizar README (junto con equipo). |
+| **wpiarpuzan** | - Incluir comando para registrar cliente.<br>- Corregir módulo de clientes.<br>- Corregir errores de importaciones.<br>- Corregir error en `nuevo_id` de objetos de valor.<br>- Correcciones para permitir ejecución de la aplicación.<br>- Corregir archivo `docker-compose.yml`.<br>- Realizar cargue inicial de AlpesPartners. |
