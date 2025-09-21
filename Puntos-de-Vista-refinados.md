@@ -1,19 +1,19 @@
 ## Punto de vista de contexto - Tipo C&C
 <img width="1114" height="673" alt="image" src="https://github.com/user-attachments/assets/d4c995d0-0f8d-467d-963a-61a3d561e88d" />
 
-## Patrones Clave  
+# Patrones Clave  
 - **Capa de Anticorrupción (ACL):** usada en los servicios que interactúan con fuentes externas. Su función es transformar y adaptar la información al lenguaje ubicuo definido en la arquitectura, evitando que la lógica del dominio se vea contaminada.  
 - **Sidecar:** aplicado en los servicios core del negocio. Permite extender sus capacidades sin aumentar la complejidad interna, desacoplando responsabilidades adicionales que antes estaban en el monolito.  
 - **Backend for Frontend (BFF):** se implementan varios BFF para personalizar la comunicación entre microservicios y diferentes tipos de clientes (web, móvil, integraciones externas), optimizando la experiencia de usuario y evitando sobrecargar los servicios core.  
 
-## Event Brokers  
+# Event Brokers  
 Se incluyen dos event brokers que orquestan la comunicación entre áreas de negocio con un modelo orientado a eventos. Esto evita concentrar toda la lógica en un único punto, reduciendo el riesgo de caer en un “monolito distribuido”.  
 
-## Puntos de Sensibilidad  
+# Puntos de Sensibilidad  
 - **Capa de Anticorrupción:** crítica para mantener la coherencia del modelo de dominio y asegurar que todas las interacciones externas se alineen al enfoque de DDD.  
 - **Event Brokers:** vitales para garantizar la escalabilidad y resiliencia, ya que son el canal central de comunicación entre microservicios y áreas de negocio.  
 
-## Trade-offs  
+# Trade-offs  
 - **Capa de Anticorrupción:** aporta coherencia y aislamiento, pero aumenta el número de servicios que mantener.  
 - **Sidecar:** facilita modularidad, aunque puede generar más componentes desplegables y costos de operación.  
 - **BFF:** mejora la experiencia de usuario y desacopla frontends, pero introduce duplicación de lógica y mayor esfuerzo de coordinación.  
@@ -23,7 +23,7 @@ Se incluyen dos event brokers que orquestan la comunicación entre áreas de neg
 ## Punto de vista de  - Tipo C&C
 <img width="962" height="1162" alt="Diagrama sin título-Página-3 drawio" src="https://github.com/user-attachments/assets/f672e403-ef4e-49d5-a927-d86d405f98b2" />
 
-## Separación por Capas  
+# Separación por Capas  
 La arquitectura separa la capa de aplicaciones (**App B2B, Consolas, Marketplace y SaaS móvil**) de los dominios de negocio mediante varios **BFF (Backend for Frontend)**. Esto permite aislar la lógica de presentación de cada canal, reducir el acoplamiento y facilitar la evolución independiente. 
  
 Todo el tráfico pasa por un **API Gateway**, que centraliza la autenticación, el enrutamiento y el control de carga. Este distribuye las solicitudes hacia tres dominios principales. 
@@ -34,10 +34,10 @@ Todo el tráfico pasa por un **API Gateway**, que centraliza la autenticación, 
  
 Las integraciones con e-commerce, ERP/CRM, redes sociales y pasarelas de pago se canalizan mediante un **BFF externo** y adaptadores. Esto permite sustituir servicios sin afectar la lógica central. Además, se usan **ACLs** por dominio para seguridad y **Sidecars** para lógica transversal.  
 
-## Puntos de Sensibilidad  
+# Puntos de Sensibilidad  
 - **API Gateway:** al ser único, constituye un riesgo crítico de disponibilidad.  
 - **BFF Externo:** debe ser flexible frente a cambios de proveedores o políticas.  
 
-## Trade-offs  
+# Trade-offs  
 - **Híbrido:** combina centralización de control con múltiples BFFs, lo que mejora gobernanza y personalización, pero también introduce riesgos de coordinación y posibles puntos de falla.  
 - **Múltiples BFFs:** aumentan personalización y escalabilidad, pero incrementan complejidad, latencia y costos de operación.  
