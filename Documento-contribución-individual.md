@@ -1,6 +1,3 @@
-# Plan de Actividades de Trabajo  
-
-# Actividades por Responsable
 # Actividades por Responsable
 
 | Responsable   | Actividades principales                                                                 |
