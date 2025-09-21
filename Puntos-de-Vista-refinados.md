@@ -23,7 +23,7 @@ Se incluyen dos event brokers que orquestan la comunicación entre áreas de neg
 ## Punto de vista de  - Tipo C&C
 <img width="962" height="1162" alt="Diagrama sin título-Página-3 drawio" src="https://github.com/user-attachments/assets/f672e403-ef4e-49d5-a927-d86d405f98b2" />
 
-# Separación por Capas  
+# Patrones Clave
 La arquitectura separa la capa de aplicaciones (**App B2B, Consolas, Marketplace y SaaS móvil**) de los dominios de negocio mediante varios **BFF (Backend for Frontend)**. Esto permite aislar la lógica de presentación de cada canal, reducir el acoplamiento y facilitar la evolución independiente. 
  
 Todo el tráfico pasa por un **API Gateway**, que centraliza la autenticación, el enrutamiento y el control de carga. Este distribuye las solicitudes hacia tres dominios principales. 
