@@ -26,7 +26,7 @@
 |               | - Creación del microservicio de Clientes
 |               | - Configuración microservicio Clientes con Pulsar para subscripción.
 |               | - Desarrollo de experimento 
-|               | - Configuración parcial en nube con GCP (Rama Configuración GCP - - Bash / k8s).
+|               | - Configuración parcial en nube con GCP (Rama Configuración GCP - Bash / k8s).
 |               | - Soporte en configuración y README.  
 |               | - Documentación de la Wiki.
 
