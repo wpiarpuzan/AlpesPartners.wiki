@@ -69,5 +69,28 @@ Se incluyen cuatro event brokers que orquestan la comunicación entre áreas de 
 
 <img width="2092" height="941" alt="AlpesPartner Entidades" src="https://github.com/user-attachments/assets/397f6215-7d4e-471d-8c44-154896bd2803" />
 
+# Descripción del Diagrama de Entidades
 
+El diagrama muestra los tres agregados principales del dominio y su composición interna:
+
+## Cliente
+- **Raíz**: `Cliente`  
+- **Objetos de valor**: `id`, `nombre`, `fechaRegistro`, `fechaNacimiento`, `email`, `totalPagos`, `ultimoPago`.  
+- Representa la identidad del usuario final y mantiene atributos inmutables y derivados.  
+
+## Pago
+- **Raíz**: `Pago`  
+- **Entidad hija**: `Transaccion`  
+- **Objetos de valor del Pago**: `id`, `partnerId`, `cycleId`, `montoTotal`, `medioPago`, `transaccionesId`, `estado`, `fechaCreacion`, `eventos`.  
+- **Objetos de valor de Transaccion**: `id`, `partnerId`, `brandId`, `payoutId`, `comision`, `eventType`, `eventTimeStamp`.  
+- El agregado asegura invariantes: secuencia válida de estados, consistencia de montos y registro correcto de transacciones.  
+
+## Campaña
+- **Raíz**: `Campaña`  
+- **Entidades internas**: `CampañaCreada`, `CampañaAprobada`, `CampañaCancelada`.  
+- **Objetos de valor**: `idCampaña`, `idCliente`, `itinerario`, `estado`, `fechaCreacion`.  
+- **Reglas de ciclo de vida**:  
+  - No puede estar aprobada si no fue creada.  
+  - No puede cancelarse sin tener un motivo válido.  
+  - Fechas de vigencia consistentes.  
 
