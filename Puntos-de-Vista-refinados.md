@@ -1,2 +1,3 @@
 ## Punto de vista de contexto - Tipo C&C
-<img width="1067" height="678" alt="image" src="https://github.com/user-attachments/assets/1ed9bf8c-2d7e-4bc8-bc46-2ecc7edcdda6" />
+<img width="1114" height="673" alt="image" src="https://github.com/user-attachments/assets/cae90a69-2f1a-474f-8f6b-8383bfd18db6" />
+
