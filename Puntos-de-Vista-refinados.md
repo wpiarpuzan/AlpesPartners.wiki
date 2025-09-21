@@ -1,6 +1,5 @@
 ## Punto de vista de contexto - Tipo C&C
 <img width="1114" height="673" alt="image" src="https://github.com/user-attachments/assets/d4c995d0-0f8d-467d-963a-61a3d561e88d" />
-# Arquitectura de Alpes Partners  
 
 ## Patrones Clave  
 - **Capa de Anticorrupción (ACL):** usada en los servicios que interactúan con fuentes externas. Su función es transformar y adaptar la información al lenguaje ubicuo definido en la arquitectura, evitando que la lógica del dominio se vea contaminada.  
@@ -20,5 +19,5 @@ Se incluyen dos event brokers que orquestan la comunicación entre áreas de neg
 - **BFF:** mejora la experiencia de usuario y desacopla frontends, pero introduce duplicación de lógica y mayor esfuerzo de coordinación.  
 - **Event Brokers:** permiten escalabilidad y comunicación asíncrona, aunque agregan complejidad en monitoreo y riesgo de latencia.  
 
-
+---
 
