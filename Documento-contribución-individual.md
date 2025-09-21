@@ -17,6 +17,7 @@
 |               | - Desarrollo y refactor de BFF (adaptadores, HTTP clients).  
 |               | - Configuración de APIs y variables (`DB_URL`, `PULSAR_BROKER_URL`).  
 |               | - Refactor a microservicios y scripts E2E.
+|               | - Soporte en configuración y README.  
 |               | - Documentación de la Wiki  
 | **FelipeRivera** | - Desarrollo del microservicio de Pagos.  
 |               | - Separación de modulos entrega inicial a microservicios
