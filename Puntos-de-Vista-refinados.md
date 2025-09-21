@@ -20,4 +20,9 @@ Se incluyen dos event brokers que orquestan la comunicación entre áreas de neg
 - **Event Brokers:** permiten escalabilidad y comunicación asíncrona, aunque agregan complejidad en monitoreo y riesgo de latencia.  
 
 ---
+# Arquitectura de Módulos  
+
+La arquitectura propuesta separa la capa de aplicaciones (**App B2B, Consolas, Marketplace y SaaS móvil**) de los dominios de negocio mediante varios **BFF (Backend for Frontend)**, lo que aísla la lógica de presentación y reduce el acoplamiento. Todo el tráfico ingresa por un **API Gateway**, encargado de la autenticación, el enrutamiento y el control de carga, dirigiendo las solicitudes a tres dominios principales: **Operación de Partners/Programas**, **Tracking, Atribución y Pagos**, y **Presentación y Consolidados**. El dominio de Operación gestiona campañas, loyalty y adaptadores sociales; el de Tracking y Pagos incorpora motores de atribución, antifraude, comisiones y procesos financieros; y el de Presentación consolida métricas, reportes y notificaciones. Las integraciones externas (e-commerce, ERP/CRM, redes sociales y pasarelas de pago) se encapsulan en un **BFF externo** con adaptadores, mientras que **ACLs** y **Sidecars** aportan seguridad y lógica transversal.  
+**Puntos de sensibilidad:** el API Gateway, al ser único, representa un riesgo de disponibilidad; y el BFF externo, que debe ser flexible frente a cambios de proveedores.  
+**Trade-offs:** la centralización mejora el control pero aumenta el riesgo de falla única; múltiples BFFs permiten personalización y escalabilidad, aunque incrementan la complejidad, la latencia y los costos de operación.  
 
