@@ -42,7 +42,8 @@ Las integraciones con e-commerce, ERP/CRM, redes sociales y pasarelas de pago se
 - **Híbrido:** combina centralización de control con múltiples BFFs, lo que mejora gobernanza y personalización, pero también introduce riesgos de coordinación y posibles puntos de falla.  
 - **Múltiples BFFs:** aumentan personalización y escalabilidad, pero incrementan complejidad, latencia y costos de operación.  
 
-## Punto de vista de contexto - Tipo C&C
+---
+## Punto de vista Funcional - Tipo C&C
 <img width="1794" height="1993" alt="AlpesPartner Componentes" src="https://github.com/user-attachments/assets/83d60d02-9b7b-4a82-a63b-141fe219863c" />
 
 # Patrones Clave  
@@ -63,3 +64,5 @@ Se incluyen cuatro event brokers que orquestan la comunicación entre áreas de 
 - **BFF:** mejora la experiencia de usuario y desacopla frontends, pero introduce duplicación de lógica y mayor esfuerzo de coordinación.  
 - **Event Brokers:** permiten escalabilidad y comunicación asíncrona, aunque agregan complejidad en monitoreo y riesgo de latencia.  
 
+---
+## Punto de vista Información - Tipo Diagrama de Entidades
