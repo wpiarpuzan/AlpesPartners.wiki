@@ -66,3 +66,8 @@ Se incluyen cuatro event brokers que orquestan la comunicación entre áreas de 
 
 ---
 ## Punto de vista Información - Tipo Diagrama de Entidades
+
+<img width="2092" height="941" alt="AlpesPartner Entidades" src="https://github.com/user-attachments/assets/397f6215-7d4e-471d-8c44-154896bd2803" />
+
+
+
