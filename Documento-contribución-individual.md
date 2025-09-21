@@ -23,13 +23,12 @@
 |               | - Separación de modulos entrega inicial a microservicios
 |               | - Implementación de saga (primer intento).  
 |               | - Desarrollo de experimento 
-|               | - Refactor a microservicios y scripts E2E.  
 |               | - Soporte en configuración y README.  
 |               | - Documentación de la Wiki
 | **wpiarpuzan** | - Desarrollo inicial del sistema (cargue de AlpesPartners).  
 |               | - Creación del microservicio de Clientes
 |               | - Desarrollo de experimento 
-|               | - Implementación de comando registrar cliente.  
+|               | - Despliegue de entrega en nube
 |               | - Soporte en configuración y README.  
 |               | - Documentación de la Wiki
 
