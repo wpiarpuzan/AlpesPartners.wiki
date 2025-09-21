@@ -20,7 +20,7 @@
 - [Mapa de contexto refinado](https://github.com/wpiarpuzan/AlpesPartners/wiki/Mapa-de-contexto-refinado)
 - [Puntos de Vista refinados](https://github.com/wpiarpuzan/AlpesPartners/wiki/Puntos-de-Vista-refinados)
 - [Colección de postman](Link)
-- [Documento contribución individual](Link)
+- [Documento contribución individual](https://github.com/wpiarpuzan/AlpesPartners/wiki/Documento-contribuci%C3%B3n-individual)
 
 
 
