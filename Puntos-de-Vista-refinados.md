@@ -43,7 +43,7 @@ Las integraciones con e-commerce, ERP/CRM, redes sociales y pasarelas de pago se
 - **Múltiples BFFs:** aumentan personalización y escalabilidad, pero incrementan complejidad, latencia y costos de operación.  
 
 ## Punto de vista de contexto - Tipo C&C
-<img width="1794" height="1992" alt="Alpes Partner Componentes" src="https://github.com/user-attachments/assets/72b3634e-3ee7-4b96-8dcc-21097065d672" />
+<img width="1794" height="1993" alt="AlpesPartner Componentes" src="https://github.com/user-attachments/assets/83d60d02-9b7b-4a82-a63b-141fe219863c" />
 
 # Patrones Clave  
 - **Capa de Anticorrupción (ACL):** usada en los servicios que interactúan con fuentes externas. Su función es transformar y adaptar la información al lenguaje ubicuo definido en la arquitectura, evitando que la lógica del dominio se vea contaminada.  
