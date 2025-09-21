@@ -39,5 +39,5 @@ Las integraciones con e-commerce, ERP/CRM, redes sociales y pasarelas de pago se
 - **BFF Externo:** debe ser flexible frente a cambios de proveedores o políticas.  
 
 ## Trade-offs  
-- **Centralización:** mejora el control, pero genera riesgo de un único punto de falla.  
+- **Híbrido:** combina centralización de control con múltiples BFFs, lo que mejora gobernanza y personalización, pero también introduce riesgos de coordinación y posibles puntos de falla.  
 - **Múltiples BFFs:** aumentan personalización y escalabilidad, pero incrementan complejidad, latencia y costos de operación.  
