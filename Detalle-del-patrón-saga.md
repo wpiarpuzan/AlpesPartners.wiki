@@ -46,6 +46,6 @@ La utilización de Pulsar como bróker de eventos, junto con el material de prue
 * La colección `postman_collection_alpespartners_saga.json` permite validar tanto el camino feliz como los procesos de compensación.
 * El archivo `README` describe los escenarios de calidad —en particular los #2, #4 y #8— que se apoyan en la implementación de esta saga.
 
-
+<img width="1536" height="1024" alt="ChatGPT Image 20 sept 2025, 22_28_33" src="https://github.com/user-attachments/assets/d3f877eb-767f-4900-9f5f-273a851722d4" />
 
 Este enfoque refleja un diseño de arquitectura robusto y orientado a eventos, que favorece la disponibilidad, la resiliencia y la capacidad de adaptación de los servicios de pago en AlpesPartners.
