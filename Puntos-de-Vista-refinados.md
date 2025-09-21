@@ -24,17 +24,14 @@ Se incluyen dos event brokers que orquestan la comunicación entre áreas de neg
 <img width="962" height="1162" alt="Diagrama sin título-Página-3 drawio" src="https://github.com/user-attachments/assets/f672e403-ef4e-49d5-a927-d86d405f98b2" />
 
 ## Separación por Capas  
-La arquitectura separa la capa de aplicaciones (**App B2B, Consolas, Marketplace y SaaS móvil**) de los dominios de negocio mediante varios **BFF (Backend for Frontend)**. Esto permite aislar la lógica de presentación de cada canal, reducir el acoplamiento y facilitar la evolución independiente.  
-
-## API Gateway  
-Todo el tráfico pasa por un **API Gateway**, que centraliza la autenticación, el enrutamiento y el control de carga. Este distribuye las solicitudes hacia tres dominios principales.  
-
-## Dominios Principales  
+La arquitectura separa la capa de aplicaciones (**App B2B, Consolas, Marketplace y SaaS móvil**) de los dominios de negocio mediante varios **BFF (Backend for Frontend)**. Esto permite aislar la lógica de presentación de cada canal, reducir el acoplamiento y facilitar la evolución independiente. 
+ 
+Todo el tráfico pasa por un **API Gateway**, que centraliza la autenticación, el enrutamiento y el control de carga. Este distribuye las solicitudes hacia tres dominios principales. 
+ 
 - **Operación de Partners/Programas:** campañas, loyalty y adaptadores para redes sociales.  
 - **Tracking, Atribución y Pagos:** motores de atribución, antifraude, cálculo de comisiones y orquestación de procesos financieros.  
 - **Presentación y Consolidados:** paneles de métricas, reportes y notificaciones para consolidar información de valor.  
-
-## Integraciones Externas  
+ 
 Las integraciones con e-commerce, ERP/CRM, redes sociales y pasarelas de pago se canalizan mediante un **BFF externo** y adaptadores. Esto permite sustituir servicios sin afectar la lógica central. Además, se usan **ACLs** por dominio para seguridad y **Sidecars** para lógica transversal.  
 
 ## Puntos de Sensibilidad  
@@ -44,5 +41,3 @@ Las integraciones con e-commerce, ERP/CRM, redes sociales y pasarelas de pago se
 ## Trade-offs  
 - **Centralización:** mejora el control, pero genera riesgo de un único punto de falla.  
 - **Múltiples BFFs:** aumentan personalización y escalabilidad, pero incrementan complejidad, latencia y costos de operación.  
-
-
