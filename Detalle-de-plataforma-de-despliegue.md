@@ -7,13 +7,12 @@ El proyecto se desarrolló con una arquitectura de **microservicios híbridos**,
 - **Clientes:** administra la información de los usuarios.  
 - **Campañas:** gestiona promociones y estrategias de marketing.  
 
-# Bases de datos
 Se definieron únicamente dos bases de datos para optimizar recursos:
 
 - **Clientes:** aislada para garantizar seguridad de la información sensible de los usuarios.  
 - **Pagos + Campañas:** compartida, ya que estas operaciones son más operativas y pueden coexistir en el mismo entorno.  
 
-# Elección de Amazon Lightsail
+### Elección de Amazon Lightsail
 La plataforma de despliegue seleccionada fue **Amazon Lightsail**, principalmente por:
 
 - **Costo accesible:** más económico y predecible que EC2 u otros servicios de AWS.  
@@ -23,7 +22,6 @@ La plataforma de despliegue seleccionada fue **Amazon Lightsail**, principalment
 <img width="347" height="151" alt="image" src="https://github.com/user-attachments/assets/f993a60c-39a8-4a25-953e-3dcfbc02e03f" />
 
 
-# Despliegue en una sola máquina
 Aunque en producción lo ideal sería separar los servicios, en este caso se desplegaron todos en una misma máquina por:
 
 - Optimización de costos.
