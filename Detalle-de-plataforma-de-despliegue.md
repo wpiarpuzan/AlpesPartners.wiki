@@ -1,4 +1,4 @@
-# Sustentación del despliegue de microservicios híbridos
+
 
 El proyecto se desarrolló con una arquitectura de **microservicios híbridos**, dividida en cuatro servicios principales:
 
